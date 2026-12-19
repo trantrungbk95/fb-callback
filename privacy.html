@@ -40,7 +40,7 @@ The tool runs entirely on the user's own computer. We do not operate any server 
 
 <h2>3. Where the data is stored</h2>
 <ul>
-  <li>Access tokens are stored only in the macOS Keychain on your computer.</li>
+  <li>Access tokens are stored only on your computer, in a file in the tool's data folder (<code>~/Library/Application Support/MetaAdsTool</code>). The file is protected by macOS file permissions so only your user account can read it; it is not encrypted and is included in your own computer backups (for example Time Machine).</li>
   <li>Ad account, Page, campaign data, images and videos you add are stored only in a local folder on your computer
       (<code>~/Library/Application Support/MetaAdsTool</code>), with daily local backups kept for 14 days.</li>
   <li>Nothing is uploaded to servers operated by us.</li>
@@ -50,7 +50,7 @@ The tool runs entirely on the user's own computer. We do not operate any server 
 <ul>
   <li><strong>Meta:</strong> the tool sends your requests directly from your computer to Meta's APIs.</li>
   <li><strong>OpenStreetMap Nominatim:</strong> only when you search for an address for location targeting, the address text you type is sent to OpenStreetMap's public geocoding service. No Facebook data is sent.</li>
-  <li><strong>Support:</strong> if you choose to send us a diagnostic file from the tool, it contains logs with tokens and secrets removed, and no images, videos or Keychain data.</li>
+  <li><strong>Support:</strong> if you choose to send us a diagnostic file from the tool, it contains logs with tokens and secrets removed, and no images, videos or access tokens.</li>
 </ul>
 <p>We do not share data with any other third party.</p>
 
@@ -59,7 +59,7 @@ The tool runs entirely on the user's own computer. We do not operate any server 
 <a href="data-deletion.html">Data deletion instructions</a>. Access tokens expire after about 60 days unless you reconnect.</p>
 
 <h2>6. Security</h2>
-<p>Tokens are kept in the macOS Keychain, the tool only listens on your own computer (localhost), and secrets are removed from logs.</p>
+<p>Tokens are kept in a file only your macOS user account can read, the tool only listens on your own computer (localhost), and secrets are removed from logs.</p>
 
 <h2>7. Contact</h2>
 <p>HỘ KINH DOANH NHÀ LÀM WEB – Email: <a href="mailto:trantrungbk95@gmail.com">trantrungbk95@gmail.com</a></p>
@@ -68,8 +68,8 @@ The tool runs entirely on the user's own computer. We do not operate any server 
 <h1>Chính sách quyền riêng tư (tóm tắt tiếng Việt)</h1>
 <p>Webmade Ads Tool là ứng dụng chạy trên máy Mac của người dùng, do <strong>HỘ KINH DOANH NHÀ LÀM WEB</strong> phát hành.
 Tool chỉ đọc thông tin tài khoản quảng cáo, Page, chiến dịch do tool tạo và số liệu của nhóm quảng cáo bạn chọn theo dõi,
-để tạo chiến dịch ở trạng thái tạm dừng và báo "Cần xem". Token lưu trong Chuỗi khoá (Keychain) của máy, dữ liệu lưu trong
-thư mục trên máy, không gửi lên máy chủ nào của chúng tôi, không bán hay chia sẻ cho bên thứ ba. Địa chỉ bạn gõ để tìm vị trí
+để tạo chiến dịch ở trạng thái tạm dừng và báo "Cần xem". Token và dữ liệu lưu trong
+thư mục của tool trên máy (token trong file chỉ tài khoản máy đó đọc được, không mã hoá, có trong bản sao lưu của chính máy), không gửi lên máy chủ nào của chúng tôi, không bán hay chia sẻ cho bên thứ ba. Địa chỉ bạn gõ để tìm vị trí
 được gửi tới dịch vụ OpenStreetMap Nominatim. Xoá dữ liệu: xem <a href="data-deletion.html">hướng dẫn xoá dữ liệu</a>.
 Liên hệ: <a href="mailto:trantrungbk95@gmail.com">trantrungbk95@gmail.com</a>.</p>
 </div>

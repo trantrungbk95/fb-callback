@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="referrer" content="no-referrer">
 <meta name="robots" content="noindex">
-<title>Meta Ads Tool – đang quay về</title>
+<title>Webmade Ads Tool – đang quay về</title>
 </head>
 <body style="font-family:system-ui,sans-serif;margin:3rem">
-<p id="m">Đang quay về Meta Ads Tool trên máy của bạn…</p>
-<noscript>Trình duyệt cần bật JavaScript để quay về Meta Ads Tool.</noscript>
+<p id="m">Đang quay về Webmade Ads Tool trên máy của bạn…</p>
+<noscript>Trình duyệt cần bật JavaScript để quay về Webmade Ads Tool.</noscript>
 <script>
-// Trang chuyển tiếp của Meta Ads Tool: Facebook chỉ trả kết quả đăng nhập về địa chỉ HTTPS,
+// Trang chuyển tiếp của Webmade Ads Tool: Facebook chỉ trả kết quả đăng nhập về địa chỉ HTTPS,
 // trang này chuyển nguyên code/state/error về tool chạy trên máy (localhost). Không lưu, không gửi đi đâu khác.
 (function () {
   var target = "http://localhost:8777/oauth/callback";
@@ -18,7 +18,7 @@
   ["code", "state", "error"].forEach(function (k) { if (q.has(k)) out.set(k, q.get(k)); });
   if (!out.has("state")) {
     document.getElementById("m").textContent =
-      "Không thấy thông tin đăng nhập. Mở Meta Ads Tool và bấm “Đăng nhập Facebook” lại.";
+      "Không thấy thông tin đăng nhập. Mở Webmade Ads Tool và bấm “Đăng nhập Facebook” lại.";
     return;
   }
   history.replaceState(null, "", location.pathname);  // bỏ code khỏi lịch sử trình duyệt
